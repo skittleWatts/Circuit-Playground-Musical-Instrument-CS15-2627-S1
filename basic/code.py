@@ -1,5 +1,6 @@
 from adafruit_circuitplayground.express import cpx
 import time
+
 # Setup code goes here
 # - Import libraries
 # - Set NeoPixel brightness
@@ -13,6 +14,7 @@ while True:
     # - Processing data
     # - Updating outputs
     # - And so on
+
 
     cpx.pixels.brightness = 0.3
     if cpx.touch_A1:
